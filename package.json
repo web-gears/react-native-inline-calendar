@@ -46,7 +46,7 @@
     "shell-quote": ">=1.8.2",
     "braces": ">=3.0.3",
     "ansi-regex": "^5.0.1",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "micromatch": ">=4.0.8",
     "ws": ">=8.17.1"
   },
